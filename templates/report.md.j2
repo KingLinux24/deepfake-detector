@@ -1,0 +1,18 @@
+# Deepfake Analysis Report
+
+Overall risk score: {{ result.risk_score }}
+Label: {{ result.label }}
+
+## Component Scores
+{% for k, v in result.components.items() %}
+- {{ k }}: {{ v }}
+{% endfor %}
+
+## Interpretation
+Scores closer to 1 indicate stronger deviation from known authentic patterns.
+Results must be reviewed by an analyst before action.
+
+## Recommended Actions
+- Validate source and chain of custody
+- Request secondary verification for sensitive requests
+- Preserve original files for forensic analysis
